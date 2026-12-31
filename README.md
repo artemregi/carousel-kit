@@ -4,6 +4,8 @@ Claude пишет текст карусели по алгоритму, код в
 
 Нужно: компьютер на Mac или Windows и подписка Claude Pro или Max.
 
+Claude Code не установлен или перестал запускаться: [установка и починка одной командой](https://github.com/artemregi/claude-install).
+
 ## Шаг 1. Поставить Claude Code
 
 Если Claude Code уже стоит (урок 0 или урок 1), пропусти этот шаг.
